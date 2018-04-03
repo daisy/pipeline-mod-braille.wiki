@@ -1,4 +1,4 @@
-# French Braille Requirement
+# French Braille Requirements
 
 **Table of Contents**
 
