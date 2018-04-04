@@ -76,7 +76,7 @@ The content of ``<doctitle>`` tag is transcribed in **Centered mode**.
 
 Note: 
 * The book title is not affected by the rule of 3 empty cells margin
-* Line break is not allowed in word
+* Line break is not allowed except in hyphenated compound word
 * Even if the book title is highlighted in the structured document, the highlight is not transcribed in Braille version
 
 ### Titles
